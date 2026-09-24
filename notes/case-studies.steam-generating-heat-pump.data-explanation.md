@@ -2,7 +2,7 @@
 id: 7s7ivn97oduzwaxoof5ai7p
 title: Data Explanation
 desc: ''
-updated: 1789968825761
+updated: 1790030033733
 created: 1789964373755
 ---
 
@@ -34,7 +34,7 @@ The next two letters represent the type of sensor. We have consistent units acro
 Acronym | Meaning | Units
 -- | -- | --
 TT | Temperature Transmitter | 0.1 degC
-PT | Pressure Transmitter | 0.2
+PT | Pressure Transmitter | kPa gauge
 LT | Level Transmitter | %
 GV | Globe Valve | 0.1 %
 VF | Volume Flow | 0.1 L/min
