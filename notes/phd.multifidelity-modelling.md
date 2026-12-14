@@ -2,7 +2,7 @@
 id: uwd50z4zru84pndgahrfmtz
 title: Multifidelity Modelling
 desc: ''
-updated: 1796875228574
+updated: 1797220883082
 created: 1796853944961
 ---
 
@@ -72,4 +72,11 @@ Let's say we are modelling the a plant steam system. We can model each process a
 
 How do these ideas apply to parameter estimation? Dynamics? Mean Horizon Estimation? etc.
 
+
+# Literature
+
+The most relevant piece of literature i've found is 
+https://www.qrg.northwestern.edu/papers/Files/QRG_Dist_Files/QRG_1991/FalkenhainerForbus_1991_CompModeling.pdf
+
+It talks about switching formulations for an electrical connection, e.g whether or not to model a wire as a resistor or a temperature dependent resistor or as a perfect conductor. This is very similar to what I am thinking of doing.
 
